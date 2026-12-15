@@ -1,0 +1,301 @@
+student_id,attendance_rate,assignment_submission_rate,platform_activity,assessment_average,cluster_id,cluster_profile
+0,82.23,92.95,2.71,75.02,2,Low Platform Activity / Steady Attendance
+1,86.72,79.27,1.41,85.69,2,Low Platform Activity / Steady Attendance
+2,55.14,74.01,8.92,56.22,1,Irregular Participation
+3,92.71,91.7,25.0,83.79,0,Consistently Engaged
+4,80.39,68.61,5.29,79.17,2,Low Platform Activity / Steady Attendance
+5,94.48,80.09,4.08,78.12,2,Low Platform Activity / Steady Attendance
+6,54.63,56.76,11.3,64.64,1,Irregular Participation
+7,70.14,50.03,15.98,80.27,1,Irregular Participation
+8,88.83,93.62,15.19,85.7,0,Consistently Engaged
+9,62.51,33.47,6.89,50.87,1,Irregular Participation
+10,79.01,88.96,1.07,67.41,2,Low Platform Activity / Steady Attendance
+11,88.45,93.9,15.88,83.27,0,Consistently Engaged
+12,85.49,80.87,3.36,77.41,2,Low Platform Activity / Steady Attendance
+13,86.4,95.13,17.0,86.39,0,Consistently Engaged
+14,48.94,67.59,7.9,68.42,1,Irregular Participation
+15,93.46,76.81,2.85,84.31,2,Low Platform Activity / Steady Attendance
+16,91.65,84.19,3.61,69.22,2,Low Platform Activity / Steady Attendance
+17,82.36,85.53,4.4,77.52,2,Low Platform Activity / Steady Attendance
+18,59.86,64.45,9.08,59.5,1,Irregular Participation
+19,62.79,55.1,10.43,58.67,1,Irregular Participation
+20,90.46,90.94,18.21,98.0,0,Consistently Engaged
+21,77.78,49.11,5.5,68.59,1,Irregular Participation
+22,81.81,85.7,6.76,70.07,2,Low Platform Activity / Steady Attendance
+23,81.26,82.31,2.75,69.06,2,Low Platform Activity / Steady Attendance
+24,60.5,52.19,11.65,50.99,1,Irregular Participation
+25,89.42,85.57,19.51,86.47,0,Consistently Engaged
+26,81.81,86.98,3.3,85.74,2,Low Platform Activity / Steady Attendance
+27,88.89,82.03,3.84,79.08,2,Low Platform Activity / Steady Attendance
+28,54.65,54.81,9.9,66.66,1,Irregular Participation
+29,90.91,85.71,4.45,80.18,2,Low Platform Activity / Steady Attendance
+30,91.57,87.33,17.29,83.14,0,Consistently Engaged
+31,63.88,74.41,7.15,75.34,1,Irregular Participation
+32,84.71,93.89,16.05,80.94,0,Consistently Engaged
+33,87.28,94.35,16.58,78.96,0,Consistently Engaged
+34,76.09,85.95,4.4,78.55,2,Low Platform Activity / Steady Attendance
+35,65.68,69.02,10.9,64.49,1,Irregular Participation
+36,93.84,92.7,19.54,81.45,0,Consistently Engaged
+37,90.49,90.21,17.38,79.61,0,Consistently Engaged
+38,87.7,87.05,16.58,76.31,0,Consistently Engaged
+39,97.82,93.36,18.03,90.76,0,Consistently Engaged
+40,88.36,87.02,20.55,95.99,0,Consistently Engaged
+41,90.44,92.05,18.6,90.23,0,Consistently Engaged
+42,88.5,94.52,6.06,69.12,2,Low Platform Activity / Steady Attendance
+43,87.6,88.1,15.22,88.12,0,Consistently Engaged
+44,88.5,97.81,16.2,86.1,0,Consistently Engaged
+45,84.02,88.72,14.93,87.41,0,Consistently Engaged
+46,84.79,87.08,3.03,74.29,2,Low Platform Activity / Steady Attendance
+47,83.31,83.54,1.95,78.3,2,Low Platform Activity / Steady Attendance
+48,53.75,59.4,9.78,64.13,1,Irregular Participation
+49,79.49,97.17,0.66,78.95,2,Low Platform Activity / Steady Attendance
+50,63.72,64.06,12.89,66.6,1,Irregular Participation
+51,51.96,30.34,9.02,69.66,1,Irregular Participation
+52,83.72,80.05,6.09,80.91,2,Low Platform Activity / Steady Attendance
+53,94.11,95.31,19.39,80.4,0,Consistently Engaged
+54,85.88,88.49,0.0,79.87,2,Low Platform Activity / Steady Attendance
+55,84.9,72.91,7.0,69.08,2,Low Platform Activity / Steady Attendance
+56,91.31,92.61,18.92,93.12,0,Consistently Engaged
+57,86.49,92.86,16.23,77.08,0,Consistently Engaged
+58,65.77,65.75,5.68,67.44,1,Irregular Participation
+59,90.55,100.0,21.27,77.71,0,Consistently Engaged
+60,78.98,73.86,4.8,87.3,2,Low Platform Activity / Steady Attendance
+61,94.88,94.63,20.32,80.04,0,Consistently Engaged
+62,97.9,99.54,19.55,92.67,0,Consistently Engaged
+63,50.78,62.98,12.85,74.73,1,Irregular Participation
+64,78.67,57.37,8.51,73.75,1,Irregular Participation
+65,86.99,85.8,15.81,84.93,0,Consistently Engaged
+66,90.34,97.61,20.06,80.09,0,Consistently Engaged
+67,80.01,86.4,3.95,71.18,2,Low Platform Activity / Steady Attendance
+68,85.8,99.46,21.8,84.89,0,Consistently Engaged
+69,58.53,54.49,9.04,72.51,1,Irregular Participation
+70,66.2,60.58,2.89,46.26,1,Irregular Participation
+71,55.35,40.47,6.04,65.17,1,Irregular Participation
+72,76.93,80.11,3.49,78.25,2,Low Platform Activity / Steady Attendance
+73,56.39,64.0,12.46,53.51,1,Irregular Participation
+74,47.41,49.15,14.38,58.0,1,Irregular Participation
+75,82.06,77.23,3.36,82.43,2,Low Platform Activity / Steady Attendance
+76,97.39,87.72,22.76,72.26,0,Consistently Engaged
+77,85.96,91.11,24.4,80.45,0,Consistently Engaged
+78,89.64,95.29,22.9,86.34,0,Consistently Engaged
+79,88.54,82.45,3.48,79.85,2,Low Platform Activity / Steady Attendance
+80,67.14,56.09,7.83,64.14,1,Irregular Participation
+81,59.7,64.05,20.0,56.46,1,Irregular Participation
+82,82.94,95.01,18.25,84.22,0,Consistently Engaged
+83,71.45,50.84,16.37,66.54,1,Irregular Participation
+84,80.06,100.0,16.84,80.15,0,Consistently Engaged
+85,68.32,53.08,19.78,64.66,1,Irregular Participation
+86,76.79,61.19,11.92,61.73,1,Irregular Participation
+87,89.82,91.69,21.49,93.71,0,Consistently Engaged
+88,87.19,93.21,20.28,85.13,0,Consistently Engaged
+89,87.68,84.32,19.71,83.69,0,Consistently Engaged
+90,80.23,72.45,12.37,55.27,1,Irregular Participation
+91,59.01,82.91,6.31,74.44,1,Irregular Participation
+92,91.81,91.02,16.68,85.59,0,Consistently Engaged
+93,82.33,92.37,7.46,87.43,2,Low Platform Activity / Steady Attendance
+94,80.2,90.71,18.56,83.07,0,Consistently Engaged
+95,84.94,91.86,15.68,89.09,0,Consistently Engaged
+96,76.2,73.73,15.09,70.59,1,Irregular Participation
+97,55.6,57.56,9.78,58.2,1,Irregular Participation
+98,84.8,80.88,5.99,70.72,2,Low Platform Activity / Steady Attendance
+99,95.02,99.59,13.71,85.08,0,Consistently Engaged
+100,82.48,94.96,5.23,75.55,2,Low Platform Activity / Steady Attendance
+101,86.77,88.99,18.39,80.36,0,Consistently Engaged
+102,99.26,92.27,18.65,79.62,0,Consistently Engaged
+103,67.03,85.0,11.96,70.5,1,Irregular Participation
+104,82.67,94.08,1.76,93.08,2,Low Platform Activity / Steady Attendance
+105,93.72,73.34,4.87,67.98,2,Low Platform Activity / Steady Attendance
+106,68.84,70.03,8.66,48.43,1,Irregular Participation
+107,85.46,96.57,16.54,86.94,0,Consistently Engaged
+108,55.44,55.02,5.48,52.98,1,Irregular Participation
+109,91.48,88.46,20.7,74.72,0,Consistently Engaged
+110,62.31,59.21,9.37,68.67,1,Irregular Participation
+111,94.29,85.38,6.3,66.27,2,Low Platform Activity / Steady Attendance
+112,94.58,93.89,17.54,87.05,0,Consistently Engaged
+113,81.17,83.68,6.95,87.16,2,Low Platform Activity / Steady Attendance
+114,87.95,76.51,5.77,76.11,2,Low Platform Activity / Steady Attendance
+115,80.51,66.01,10.44,66.03,1,Irregular Participation
+116,68.67,66.92,2.0,66.68,1,Irregular Participation
+117,91.4,82.27,5.46,71.79,2,Low Platform Activity / Steady Attendance
+118,63.1,48.25,5.0,71.13,1,Irregular Participation
+119,86.33,74.48,5.79,80.29,2,Low Platform Activity / Steady Attendance
+120,94.66,89.14,16.55,78.98,0,Consistently Engaged
+121,49.85,63.92,8.63,70.69,1,Irregular Participation
+122,57.44,62.18,5.11,70.04,1,Irregular Participation
+123,72.58,47.9,16.02,80.94,1,Irregular Participation
+124,64.44,53.08,4.82,74.13,1,Irregular Participation
+125,92.13,94.11,4.52,66.74,2,Low Platform Activity / Steady Attendance
+126,83.36,95.25,16.01,87.48,0,Consistently Engaged
+127,78.69,38.34,7.96,63.34,1,Irregular Participation
+128,70.39,53.88,8.76,74.48,1,Irregular Participation
+129,91.26,83.67,8.15,65.01,2,Low Platform Activity / Steady Attendance
+130,51.2,55.39,10.29,73.84,1,Irregular Participation
+131,49.66,57.13,11.12,60.1,1,Irregular Participation
+132,59.69,37.55,2.0,59.36,1,Irregular Participation
+133,66.16,48.27,12.9,66.35,1,Irregular Participation
+134,86.34,67.03,3.14,75.31,2,Low Platform Activity / Steady Attendance
+135,80.21,79.23,4.95,77.97,2,Low Platform Activity / Steady Attendance
+136,57.07,55.06,10.24,85.0,1,Irregular Participation
+137,70.77,62.83,5.56,58.46,1,Irregular Participation
+138,85.0,42.26,13.74,64.33,1,Irregular Participation
+139,93.24,90.63,21.25,89.48,0,Consistently Engaged
+140,57.52,69.06,10.52,74.93,1,Irregular Participation
+141,64.11,77.3,3.99,65.23,1,Irregular Participation
+142,68.11,69.25,17.01,62.77,1,Irregular Participation
+143,85.0,39.97,6.84,67.77,1,Irregular Participation
+144,83.88,81.85,6.63,74.67,2,Low Platform Activity / Steady Attendance
+145,86.22,88.5,5.54,58.5,2,Low Platform Activity / Steady Attendance
+146,71.86,60.58,9.5,68.13,1,Irregular Participation
+147,76.9,93.11,15.06,97.92,0,Consistently Engaged
+148,88.54,89.99,20.04,88.77,0,Consistently Engaged
+149,87.41,93.93,14.29,81.85,0,Consistently Engaged
+150,97.06,73.98,4.69,81.97,2,Low Platform Activity / Steady Attendance
+151,63.58,49.63,5.02,80.79,1,Irregular Participation
+152,82.82,79.1,8.28,68.0,2,Low Platform Activity / Steady Attendance
+153,59.46,64.73,10.79,57.27,1,Irregular Participation
+154,100.0,89.5,3.3,77.26,2,Low Platform Activity / Steady Attendance
+155,86.74,73.32,5.3,68.33,2,Low Platform Activity / Steady Attendance
+156,98.79,84.93,3.95,80.47,2,Low Platform Activity / Steady Attendance
+157,96.78,93.65,14.26,82.59,0,Consistently Engaged
+158,56.24,54.67,13.7,65.25,1,Irregular Participation
+159,87.49,94.86,12.14,85.9,0,Consistently Engaged
+160,86.18,95.04,2.62,79.47,2,Low Platform Activity / Steady Attendance
+161,53.02,54.95,9.42,71.3,1,Irregular Participation
+162,91.21,92.24,20.86,89.95,0,Consistently Engaged
+163,83.9,98.2,19.9,84.12,0,Consistently Engaged
+164,87.0,92.4,15.85,88.74,0,Consistently Engaged
+165,44.33,66.36,8.96,59.38,1,Irregular Participation
+166,89.09,83.97,4.76,69.07,2,Low Platform Activity / Steady Attendance
+167,93.52,83.42,2.9,87.49,2,Low Platform Activity / Steady Attendance
+168,62.25,60.22,14.98,71.37,1,Irregular Participation
+169,88.07,93.39,20.75,93.85,0,Consistently Engaged
+170,82.68,93.54,15.92,82.18,0,Consistently Engaged
+171,92.53,88.52,6.1,71.63,2,Low Platform Activity / Steady Attendance
+172,99.73,79.16,0.85,65.92,2,Low Platform Activity / Steady Attendance
+173,90.86,97.23,17.66,86.46,0,Consistently Engaged
+174,92.57,85.94,16.13,81.54,0,Consistently Engaged
+175,86.0,96.93,3.65,74.79,2,Low Platform Activity / Steady Attendance
+176,81.29,49.68,13.29,67.3,1,Irregular Participation
+177,84.25,88.04,18.19,91.95,0,Consistently Engaged
+178,92.02,79.23,4.1,78.24,2,Low Platform Activity / Steady Attendance
+179,64.67,46.44,16.68,53.48,1,Irregular Participation
+180,90.63,86.58,6.8,82.99,2,Low Platform Activity / Steady Attendance
+181,92.48,86.34,19.07,80.03,0,Consistently Engaged
+182,88.95,83.72,3.06,80.16,2,Low Platform Activity / Steady Attendance
+183,76.72,89.88,4.15,76.73,2,Low Platform Activity / Steady Attendance
+184,49.06,71.11,13.03,60.3,1,Irregular Participation
+185,88.8,87.13,3.26,73.73,2,Low Platform Activity / Steady Attendance
+186,81.58,91.82,2.66,83.07,2,Low Platform Activity / Steady Attendance
+187,41.98,80.12,2.0,59.94,1,Irregular Participation
+188,90.03,92.23,20.44,84.31,0,Consistently Engaged
+189,91.04,88.87,11.92,80.05,0,Consistently Engaged
+190,89.07,95.15,17.82,94.2,0,Consistently Engaged
+191,64.37,61.04,17.4,56.69,1,Irregular Participation
+192,94.3,76.85,1.55,84.33,2,Low Platform Activity / Steady Attendance
+193,85.58,84.2,4.12,90.62,2,Low Platform Activity / Steady Attendance
+194,78.26,88.55,6.16,74.95,2,Low Platform Activity / Steady Attendance
+195,87.67,91.89,21.41,91.59,0,Consistently Engaged
+196,84.0,96.58,4.16,75.86,2,Low Platform Activity / Steady Attendance
+197,87.01,96.61,6.32,79.95,2,Low Platform Activity / Steady Attendance
+198,91.88,89.73,14.77,89.75,0,Consistently Engaged
+199,91.39,85.36,4.85,83.35,2,Low Platform Activity / Steady Attendance
+200,88.83,91.35,13.87,84.87,0,Consistently Engaged
+201,62.51,52.05,17.53,52.87,1,Irregular Participation
+202,89.93,87.75,18.14,85.45,0,Consistently Engaged
+203,82.39,85.34,5.4,83.76,2,Low Platform Activity / Steady Attendance
+204,58.0,70.45,9.87,85.0,1,Irregular Participation
+205,79.63,99.14,2.93,89.4,2,Low Platform Activity / Steady Attendance
+206,96.08,75.89,4.86,82.59,2,Low Platform Activity / Steady Attendance
+207,47.97,72.08,4.84,79.99,1,Irregular Participation
+208,84.47,96.63,10.0,84.35,2,Low Platform Activity / Steady Attendance
+209,65.74,60.57,3.38,69.25,1,Irregular Participation
+210,75.58,63.12,10.22,60.14,1,Irregular Participation
+211,89.92,85.46,3.86,76.74,2,Low Platform Activity / Steady Attendance
+212,87.65,93.03,19.55,88.28,0,Consistently Engaged
+213,91.81,88.44,22.32,85.15,0,Consistently Engaged
+214,81.32,83.37,3.28,83.16,2,Low Platform Activity / Steady Attendance
+215,94.06,95.85,17.24,89.14,0,Consistently Engaged
+216,82.61,93.04,14.4,82.17,0,Consistently Engaged
+217,92.13,89.32,5.7,68.27,2,Low Platform Activity / Steady Attendance
+218,63.93,54.15,10.06,69.44,1,Irregular Participation
+219,93.69,92.91,15.62,80.07,0,Consistently Engaged
+220,74.72,66.85,15.38,71.69,1,Irregular Participation
+221,95.77,70.77,3.01,74.04,2,Low Platform Activity / Steady Attendance
+222,86.6,88.26,2.7,92.82,2,Low Platform Activity / Steady Attendance
+223,70.04,63.05,5.57,74.48,1,Irregular Participation
+224,82.88,86.39,13.16,97.55,0,Consistently Engaged
+225,75.91,93.3,0.0,92.04,2,Low Platform Activity / Steady Attendance
+226,72.12,63.25,12.62,66.9,1,Irregular Participation
+227,91.79,88.57,19.99,81.4,0,Consistently Engaged
+228,82.13,89.22,5.27,68.63,2,Low Platform Activity / Steady Attendance
+229,93.68,85.75,8.15,82.09,2,Low Platform Activity / Steady Attendance
+230,90.98,87.08,20.56,81.62,0,Consistently Engaged
+231,84.7,75.04,7.37,73.92,2,Low Platform Activity / Steady Attendance
+232,88.04,69.71,3.93,66.66,2,Low Platform Activity / Steady Attendance
+233,81.69,87.99,5.09,82.87,2,Low Platform Activity / Steady Attendance
+234,51.17,64.53,9.26,65.27,1,Irregular Participation
+235,81.38,91.23,17.05,92.83,0,Consistently Engaged
+236,95.29,86.72,16.04,76.56,0,Consistently Engaged
+237,88.04,92.69,19.07,92.08,0,Consistently Engaged
+238,95.78,88.96,0.52,64.48,2,Low Platform Activity / Steady Attendance
+239,81.86,86.64,4.24,70.72,2,Low Platform Activity / Steady Attendance
+240,80.61,79.43,1.43,75.56,2,Low Platform Activity / Steady Attendance
+241,81.9,81.25,5.85,55.73,2,Low Platform Activity / Steady Attendance
+242,65.35,84.9,7.81,66.1,1,Irregular Participation
+243,88.49,92.74,20.6,81.96,0,Consistently Engaged
+244,90.34,85.31,3.03,75.6,2,Low Platform Activity / Steady Attendance
+245,71.7,50.44,8.91,58.47,1,Irregular Participation
+246,64.92,60.86,8.56,68.87,1,Irregular Participation
+247,81.9,91.52,5.05,83.74,2,Low Platform Activity / Steady Attendance
+248,81.67,86.46,4.79,60.93,2,Low Platform Activity / Steady Attendance
+249,97.62,88.79,21.16,88.66,0,Consistently Engaged
+250,71.23,54.15,17.51,70.45,1,Irregular Participation
+251,93.06,92.93,21.1,84.04,0,Consistently Engaged
+252,72.18,45.47,8.29,49.68,1,Irregular Participation
+253,89.31,90.32,19.68,81.64,0,Consistently Engaged
+254,44.61,40.06,16.12,56.19,1,Irregular Participation
+255,65.47,66.76,15.42,52.32,1,Irregular Participation
+256,81.18,93.19,19.21,83.72,0,Consistently Engaged
+257,88.9,94.5,18.34,79.96,0,Consistently Engaged
+258,83.14,84.33,4.79,68.72,2,Low Platform Activity / Steady Attendance
+259,94.11,88.32,24.43,90.85,0,Consistently Engaged
+260,94.84,95.43,16.52,87.95,0,Consistently Engaged
+261,86.62,89.28,24.37,90.15,0,Consistently Engaged
+262,89.05,90.11,3.08,85.63,2,Low Platform Activity / Steady Attendance
+263,80.43,100.0,19.95,89.88,0,Consistently Engaged
+264,87.35,88.61,18.84,90.7,0,Consistently Engaged
+265,71.14,35.54,8.98,64.69,1,Irregular Participation
+266,93.29,76.99,5.47,64.85,2,Low Platform Activity / Steady Attendance
+267,80.02,52.18,5.95,74.26,1,Irregular Participation
+268,82.84,90.14,4.48,74.43,2,Low Platform Activity / Steady Attendance
+269,87.29,83.31,3.92,76.88,2,Low Platform Activity / Steady Attendance
+270,95.15,93.17,13.44,84.89,0,Consistently Engaged
+271,91.62,93.0,14.22,86.87,0,Consistently Engaged
+272,81.45,69.95,4.37,70.6,2,Low Platform Activity / Steady Attendance
+273,73.82,49.73,11.78,50.05,1,Irregular Participation
+274,92.24,80.0,5.83,77.57,2,Low Platform Activity / Steady Attendance
+275,54.18,49.8,8.5,69.13,1,Irregular Participation
+276,59.24,55.78,14.37,81.31,1,Irregular Participation
+277,91.66,87.23,19.33,86.94,0,Consistently Engaged
+278,91.72,94.09,23.3,80.69,0,Consistently Engaged
+279,86.41,80.49,7.15,82.75,2,Low Platform Activity / Steady Attendance
+280,81.18,75.24,4.99,71.53,2,Low Platform Activity / Steady Attendance
+281,88.87,88.36,12.4,88.57,0,Consistently Engaged
+282,84.65,63.48,7.71,59.82,1,Irregular Participation
+283,81.89,80.83,0.89,64.15,2,Low Platform Activity / Steady Attendance
+284,79.8,54.27,14.64,66.87,1,Irregular Participation
+285,87.83,87.2,6.35,91.77,2,Low Platform Activity / Steady Attendance
+286,54.41,52.75,12.78,52.34,1,Irregular Participation
+287,53.17,67.66,3.23,66.76,1,Irregular Participation
+288,74.55,58.13,14.51,52.83,1,Irregular Participation
+289,88.83,87.43,19.89,92.43,0,Consistently Engaged
+290,91.64,91.71,19.76,96.26,0,Consistently Engaged
+291,91.19,83.33,7.47,77.05,2,Low Platform Activity / Steady Attendance
+292,82.55,66.52,11.89,49.61,1,Irregular Participation
+293,80.1,88.01,4.69,85.55,2,Low Platform Activity / Steady Attendance
+294,97.33,95.16,24.94,85.58,0,Consistently Engaged
+295,81.87,69.96,12.84,64.37,1,Irregular Participation
+296,97.69,88.74,13.69,87.99,0,Consistently Engaged
+297,54.32,52.89,6.9,53.48,1,Irregular Participation
+298,83.94,84.9,3.91,81.31,2,Low Platform Activity / Steady Attendance
+299,65.05,43.22,13.48,58.66,1,Irregular Participation

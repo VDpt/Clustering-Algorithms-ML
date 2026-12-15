@@ -1,0 +1,22 @@
+Dataset,Algorithm,N_Clusters_Found,Silhouette_Score,Davies_Bouldin,Calinski_Harabasz,Runtime_sec
+Spherical Blobs,K-Means,4,0.8796,0.1678,9129.07,0.0566
+Spherical Blobs,K-Medoids,4,0.8796,0.1678,9129.07,0.0024
+Spherical Blobs,Agglomerative,4,0.8796,0.1678,9129.07,0.0024
+Spherical Blobs,Divisive,4,0.8796,0.1678,9129.07,0.06
+Spherical Blobs,DBSCAN,4,0.8796,0.1678,9129.07,0.0023
+Spherical Blobs,HDBSCAN,4,0.8796,0.1678,9129.07,0.0048
+Spherical Blobs,GMM,4,0.8796,0.1678,9129.07,0.0102
+Interleaving Moons,K-Means,2,0.4945,0.8057,416.27,0.0368
+Interleaving Moons,K-Medoids,2,0.4859,0.8123,399.24,0.0025
+Interleaving Moons,Agglomerative,2,0.4534,0.8447,336.85,0.0029
+Interleaving Moons,Divisive,2,0.4945,0.8057,416.27,0.0201
+Interleaving Moons,DBSCAN,2,0.3824,1.0234,257.06,0.0022
+Interleaving Moons,HDBSCAN,2,0.3824,1.0234,257.06,0.0064
+Interleaving Moons,GMM,2,0.4946,0.8056,416.11,0.009
+Varied Density + Outliers,K-Means,3,0.8304,0.2508,2731.74,0.0371
+Varied Density + Outliers,K-Medoids,3,0.8304,0.2508,2731.74,0.0025
+Varied Density + Outliers,Agglomerative,3,0.8211,0.2713,2302.15,0.0021
+Varied Density + Outliers,Divisive,3,0.8298,0.248,2697.03,0.0337
+Varied Density + Outliers,DBSCAN,3,0.8639,0.2149,4719.63,0.0025
+Varied Density + Outliers,HDBSCAN,3,0.8554,0.2203,4021.92,0.0055
+Varied Density + Outliers,GMM,3,0.8012,0.2995,1720.01,0.0144
