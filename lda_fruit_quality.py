@@ -91,7 +91,7 @@ ax.axvline(0, color="grey", linewidth=0.6, linestyle="--")
 ax.set_xlabel(f"LD1 ({evr[0]*100:.1f}% between-class variance)", fontsize=10)
 ax.set_ylabel(f"LD2 ({evr[1]*100:.1f}% between-class variance)", fontsize=10)
 ax.set_title("LDA — Fruit Quality Grades in 2D Discriminant Space\n"
-             "Fundamentals Of Machine Learning | Rehima Ali | 1619/16",
+             "Fundamentals Of Machine Learning",
              fontsize=11, fontweight="bold")
 ax.legend(fontsize=10, title="Quality Grade")
 ax.grid(alpha=0.3, linestyle="--")

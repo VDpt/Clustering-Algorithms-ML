@@ -73,7 +73,7 @@ print(loadings.round(4).to_string())
 # ── 6. Figures ────────────────────────────────────────────────────────────────
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.5))
 fig.suptitle("PCA — Medical Patient Health Indicators\n"
-             "Fundamentals Of Machine Learning | Rehima Ali | 1619/16",
+             "Fundamentals Of Machine Learning",
              fontsize=11, fontweight="bold")
 
 # Scree plot
